@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<title>MTB – Home Video Library</title><style>
+:root{--bg:#f6f8f9;--fg:#10181a;--muted:#55666b;--card:#fff;--line:#dde5e7;--accent:#0f7f73}
+@media (prefers-color-scheme:dark){:root{--bg:#0c1214;--fg:#e8eff1;--muted:#93a6ab;--card:#141c1f;--line:#24313a;--accent:#3cc7b4}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,"PingFang SC",sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+nav a{color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;background:var(--card)}
+nav a.home{display:inline-flex;align-items:center;gap:6px;color:var(--fg);font-weight:600}nav a.home img{border-radius:4px}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:24px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:17px;margin:20px 0 4px}p,li{margin:4px 0}ul{padding-left:20px}.muted{color:var(--muted);font-size:14px}
+a{color:var(--accent)}
+.hero{display:flex;gap:20px;align-items:center}.hero img{border-radius:22%;width:96px;height:96px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}.shots img{width:100%;height:auto;border-radius:12px}
+</style></head>
+<body><main><nav><a class="home" href="./"><img src="assets/favicon.png" alt="" width="16" height="16">MTB</a><a href="#en">English</a><a href="#zh-Hans">简体中文</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<section id="en" lang="en">
+<div class="hero"><img src="assets/icon.png" alt="MTB app icon"><div><h1>MTB</h1><p class="muted">Home Video Library for iPhone and iPad</p></div></div>
+<p>MTB is the iPhone and iPad app for MyTube, the self-hosted media server you run on your own computer or NAS. Browse, search and play your library, keep it organized with collections, tags and favorites, and pick up where you left off — with Picture in Picture, background audio and captions.</p>
+<p>You need your own MyTube server. MTB collects no data: it only talks to the server you enter. <a href="privacy.html">Privacy Policy</a> · <a href="support.html">Support</a></p>
+<div class="shots"><img src="assets/shots/en-US/01-library.webp" alt="" loading="lazy" width="600" height="1303"><img src="assets/shots/en-US/02-player.webp" alt="" loading="lazy" width="600" height="1303"><img src="assets/shots/en-US/03-collections.webp" alt="" loading="lazy" width="600" height="1303"></div>
+</section>
+<section id="zh-Hans" lang="zh-Hans">
+<div class="hero"><img src="assets/icon.png" alt="MTB 图标"><div><h1>MTB</h1><p class="muted">iPhone 和 iPad 上的家庭视频库</p></div></div>
+<p>MTB 是 MyTube 的 iPhone 和 iPad App。MyTube 是你在自己的电脑或 NAS 上运行的自建媒体服务器。浏览、搜索和播放你的视频库，用合集、标签和收藏整理好，下次从上次看到的地方接着看，支持画中画、后台播放和字幕。</p>
+<p>需要你自己的 MyTube 服务器。MTB 不收集任何数据，只和你填写的服务器通信。<a href="privacy.html">隐私政策</a> · <a href="support.html">支持</a></p>
+<div class="shots"><img src="assets/shots/zh-Hans/01-library.webp" alt="" loading="lazy" width="600" height="1303"><img src="assets/shots/zh-Hans/02-player.webp" alt="" loading="lazy" width="600" height="1303"><img src="assets/shots/zh-Hans/03-collections.webp" alt="" loading="lazy" width="600" height="1303"></div>
+</section>
+</main></body></html>

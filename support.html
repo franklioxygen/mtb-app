@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<title>MTB – Support</title><style>
+:root{--bg:#f6f8f9;--fg:#10181a;--muted:#55666b;--card:#fff;--line:#dde5e7;--accent:#0f7f73}
+@media (prefers-color-scheme:dark){:root{--bg:#0c1214;--fg:#e8eff1;--muted:#93a6ab;--card:#141c1f;--line:#24313a;--accent:#3cc7b4}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,"PingFang SC",sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+nav a{color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;background:var(--card)}
+nav a.home{display:inline-flex;align-items:center;gap:6px;color:var(--fg);font-weight:600}nav a.home img{border-radius:4px}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:24px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:17px;margin:20px 0 4px}p,li{margin:4px 0}ul{padding-left:20px}.muted{color:var(--muted);font-size:14px}
+a{color:var(--accent)}
+.hero{display:flex;gap:20px;align-items:center}.hero img{border-radius:22%;width:96px;height:96px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}.shots img{width:100%;height:auto;border-radius:12px}
+</style></head>
+<body><main><nav><a class="home" href="./"><img src="assets/favicon.png" alt="" width="16" height="16">MTB</a><a href="#en">English</a><a href="#zh-Hans">简体中文</a><a href="privacy.html">Privacy</a></nav>
+<section id="en" lang="en">
+<h1>Support</h1>
+<p>MTB is the iPhone and iPad app for <b>MyTube</b>, a self-hosted media server you run on your own computer or NAS. You need your own MyTube server to use it.</p>
+<h2>Requirements</h2>
+<ul><li>iPhone or iPad with iOS / iPadOS 27 or later</li><li>A MyTube server you can reach from the device</li></ul>
+<h2>Connecting</h2>
+<ul><li>Enter your server's address, for example <code>http://192.168.1.50:5556</code> at home or <code>https://videos.example.com</code> over the internet.</li>
+<li>For a server on your home network, allow Local Network access when MTB asks. You can change it later in Settings › Privacy &amp; Security › Local Network.</li>
+<li>Sign in with the owner password, or with a visitor account the owner created.</li></ul>
+<h2>Common problems</h2>
+<ul><li><b>“Can't find a server” or “refused the connection”</b>: check the address and port, and that the server is running.</li>
+<li><b>“The server's certificate is not valid”</b>: use a trusted certificate, or install and trust your own CA on the device.</li>
+<li><b>Plain HTTP warning</b>: an internet address without HTTPS sends your password unencrypted. Use HTTPS for access from outside your home.</li>
+<li><b>Signed out after a while</b>: turn on “Stay signed in” so MTB can sign in again when the server's 24-hour session ends.</li></ul>
+<h2>Contact</h2>
+<p>Report a problem or ask a question on <a href="https://github.com/franklioxygen/mtb-app/issues">GitHub Issues</a>.</p>
+</section>
+<section id="zh-Hans" lang="zh-Hans">
+<h1>支持</h1>
+<p>MTB 是 <b>MyTube</b> 的 iPhone 和 iPad App。MyTube 是你在自己的电脑或 NAS 上运行的自建媒体服务器。使用 MTB 需要你自己的 MyTube 服务器。</p>
+<h2>要求</h2>
+<ul><li>iOS / iPadOS 27 或更新版本的 iPhone 或 iPad</li><li>一台设备能访问到的 MyTube 服务器</li></ul>
+<h2>连接</h2>
+<ul><li>填写服务器地址，例如在家里用 <code>http://192.168.1.50:5556</code>，通过互联网用 <code>https://videos.example.com</code>。</li>
+<li>连接家庭网络中的服务器时，在 MTB 请求时允许“本地网络”访问。之后可以在“设置 › 隐私与安全性 › 本地网络”中修改。</li>
+<li>用所有者密码登录，或使用所有者创建的访客账号。</li></ul>
+<h2>常见问题</h2>
+<ul><li><b>“找不到服务器”或“服务器拒绝了连接”</b>：检查地址和端口，并确认服务器正在运行。</li>
+<li><b>“服务器的证书无效”</b>：使用受信任的证书，或在设备上安装并信任你自己的 CA。</li>
+<li><b>明文 HTTP 提醒</b>：不带 HTTPS 的互联网地址会以未加密的形式传输密码。从外面访问请使用 HTTPS。</li>
+<li><b>过一段时间后被退出登录</b>：打开“保持登录”，服务器的 24 小时会话结束后 MTB 会自动重新登录。</li></ul>
+<h2>联系</h2>
+<p>在 <a href="https://github.com/franklioxygen/mtb-app/issues">GitHub Issues</a> 反馈问题或提问。</p>
+</section>
+</main></body></html>
